@@ -1,5 +1,5 @@
 (function(){
-  const FLAG = 'L4F{cookie_mastery_2025}';
+  const FLAG = 'TDRGe2Nvb2tpZV9tYXN0ZXJ5XzIwMjV9';
   const COOKIE_NAME = 'ctf_flag';
 
   function b64(s){ return btoa(s); }
