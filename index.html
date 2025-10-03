@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CTF — Cookie Flag Challenge</title>
+  <style>
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial;background:#071018;color:#d6f6f3;display:flex;align-items:center;justify-content:center;height:100vh;margin:0}
+    .card{width:720px;background:#07262b;padding:22px;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,0.6)}
+    h1{margin:0 0 8px;font-size:20px}
+    p{color:#9fdad5;margin:6px 0 12px}
+    .controls{display:flex;gap:8px}
+    button{background:#2dd4bf;border:0;padding:8px 12px;border-radius:8px;cursor:pointer;color:#002}
+    pre{background:#021417;padding:12px;border-radius:8px;color:#8ff;white-space:pre-wrap}
+    .muted{color:#98a8ad;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>CTF — Cookie Flag Challenge</h1>
+    <p>Petunjuk singkat: <strong>jawaban terdapat pada value cookie</strong></p>
+
+    <div class="controls">
+      <button id="startBtn">Set Cookie (prepare)</button>
+      <button id="hintBtn">Show Hint</button>
+      <button id="resetBtn">Reset Cookie</button>
+    </div>
+
+    <section style="margin-top:12px">
+      <div class="muted">Challenge details</div>
+      <pre id="status">Status: waiting</pre>
+    </section>
+
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
